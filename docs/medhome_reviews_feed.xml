@@ -4,6 +4,111 @@
   <publisher><n>medhome.in.ua</n><favicon>https://medhome.in.ua/favicon.ico</favicon></publisher>
   <reviews>
     <review>
+      <review_id>3ed90d5533c8</review_id>
+      <reviewer><n>Дар'я К.</n></reviewer>
+      <review_timestamp>2026-12-06T04:28:11+02:00</review_timestamp>
+      <content>Відмінний товар. Актуальна ціна</content>
+      <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
+      <ratings><overall min="1" max="5">5</overall></ratings>
+      <products><product><product_ids>
+            <mpns><mpn>3139643255</mpn></mpns>
+            <brands><brand>MEDICA+</brand></brands>
+      </product_ids>
+      <product_name>Массажер для лица MEDICA+ SkinLifting PRO 10x с микротоками, RF и функцией лифтинга (Japan)</product_name>
+      <product_url>https://medhome.in.ua/p3139643255-massazher-dlya-litsa.html?source=merchant_center</product_url>
+      </product></products>
+    </review>
+    <review>
+      <review_id>e7df584b53f0</review_id>
+      <reviewer><n>Андрій К.</n></reviewer>
+      <review_timestamp>2026-12-05T23:07:33+02:00</review_timestamp>
+      <content>Відмінний товар. Ввічливий продавець</content>
+      <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
+      <ratings><overall min="1" max="5">5</overall></ratings>
+      <products><product><product_ids>
+            <mpns><mpn>2833933519</mpn></mpns>
+            <brands><brand>B.Well</brand></brands>
+      </product_ids>
+      <product_name>Автоматический тонометр B.Well PRO-25 + USB, (M-L) с адаптером</product_name>
+      <product_url>https://medhome.in.ua/p2833933519-avtomaticheskij-tonometr-bwell.html?source=merchant_center</product_url>
+      </product></products>
+    </review>
+    <review>
+      <review_id>f4a8bd49d35a</review_id>
+      <reviewer><n>Олена З.</n></reviewer>
+      <review_timestamp>2026-12-05T13:02:20+02:00</review_timestamp>
+      <content>Відмінний товар. Гарне обслуговування. Актуальний опис. Швидко відправили. Ввічливий продавець. Товар був у наявності</content>
+      <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
+      <ratings><overall min="1" max="5">5</overall></ratings>
+      <products><product><product_ids>
+            <mpns><mpn>2436399429</mpn></mpns>
+            <brands><brand>Medhome</brand></brands>
+      </product_ids>
+      <product_name>Электрическая звуковая зубная щетка B.Well MED-870</product_name>
+      <product_url>https://medhome.in.ua/p2436399429-elektricheskaya-zvukovaya-zubnaya.html?source=merchant_center</product_url>
+      </product></products>
+    </review>
+    <review>
+      <review_id>c0ca906e01be</review_id>
+      <reviewer><n>Любов С.</n></reviewer>
+      <review_timestamp>2026-12-03T12:33:04+02:00</review_timestamp>
+      <content>Відмінний товар. Гарне обслуговування. Актуальний опис. Ввічливий продавець. Актуальна ціна. Товар був у наявності</content>
+      <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
+      <ratings><overall min="1" max="5">5</overall></ratings>
+      <products><product><product_ids>
+            <mpns><mpn>3091990069</mpn></mpns>
+            <brands><brand>Yuwell</brand></brands>
+      </product_ids>
+      <product_name>Система непрерывного мониторинга глюкозы (CGM) Yuwell Anytime AT 5P</product_name>
+      <product_url>https://medhome.in.ua/p3091990069-sistema-nepreryvnogo-monitoringa.html?source=merchant_center</product_url>
+      </product></products>
+    </review>
+    <review>
+      <review_id>1388b7de25cd</review_id>
+      <reviewer><n>Ярослав К.</n></reviewer>
+      <review_timestamp>2026-12-03T08:53:40+02:00</review_timestamp>
+      <content>Я замовляв гомілкостопний ортез,але не вказано розмір.у мене 41 розмір/М/.. Гарне обслуговування</content>
+      <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
+      <ratings><overall min="1" max="5">5</overall></ratings>
+      <products><product><product_ids>
+            <mpns><mpn>1508478261</mpn></mpns>
+            <brands><brand>Aurafix</brand></brands>
+      </product_ids>
+      <product_name>Рефлекторный ортез стоподержатель - Aurafix ORT-16</product_name>
+      <product_url>https://medhome.in.ua/p1508478261-reflektornyj-ortez-stopoderzhatel.html?source=merchant_center</product_url>
+      </product></products>
+    </review>
+    <review>
+      <review_id>3af3fb8fa442</review_id>
+      <reviewer><n>Елена А.</n></reviewer>
+      <review_timestamp>2026-12-02T14:06:46+02:00</review_timestamp>
+      <content>Від товару відмовилась, надіславши заздалегідь на електронну адресу відмову. Скасувала доставку на «Новій пошті» заздалегідь. Повернули не всі кошти за товар. Прикро з такої ситуації.. Неввічливий продавець</content>
+      <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
+      <ratings><overall min="1" max="5">5</overall></ratings>
+      <products><product><product_ids>
+            <mpns><mpn>RENASYS TOUCH</mpn></mpns>
+            <brands><brand>Smith &amp; Nephew</brand></brands>
+      </product_ids>
+      <product_name>Канистра RENASYS TOUCH 800 мл с отвердителем (66801274)</product_name>
+      <product_url>https://medhome.in.ua/p3242549741-kanistra-renasys-touch.html?source=merchant_center</product_url>
+      </product></products>
+    </review>
+    <review>
+      <review_id>0b94f69f6955</review_id>
+      <reviewer><n>Юлия В.</n></reviewer>
+      <review_timestamp>2026-11-30T12:02:46+02:00</review_timestamp>
+      <content>Відмінний товар</content>
+      <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
+      <ratings><overall min="1" max="5">5</overall></ratings>
+      <products><product><product_ids>
+            <mpns><mpn>1521579408</mpn></mpns>
+            <brands><brand>Orliman</brand></brands>
+      </product_ids>
+      <product_name>Эластичный бандаж на голень OS6804 Orliman Sport</product_name>
+      <product_url>https://medhome.in.ua/p1521579408-elastichnyj-bandazh-golen.html?source=merchant_center</product_url>
+      </product></products>
+    </review>
+    <review>
       <review_id>4c35b9e6f8a6</review_id>
       <reviewer><n>Елена Г.</n></reviewer>
       <review_timestamp>2026-11-29T20:45:47+02:00</review_timestamp>
@@ -64,8 +169,8 @@
       </product></products>
     </review>
     <review>
-      <review_id>744722215793</review_id>
-      <reviewer><n>Юлия Ш.</n></reviewer>
+      <review_id>e4c9332e9166</review_id>
+      <reviewer><n>Юлія Ш.</n></reviewer>
       <review_timestamp>2026-11-23T11:13:34+02:00</review_timestamp>
       <content>Отримали мікроскоп. Дитина хотіла на миколая, але до свята він мій 😅 дуже цікаво розглядати будь що). Актуальний опис. Швидко відправили. Актуальна ціна. Товар був у наявності</content>
       <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
@@ -1849,8 +1954,8 @@
       </product></products>
     </review>
     <review>
-      <review_id>5d1b9f2de710</review_id>
-      <reviewer><n>Екатерина У.</n></reviewer>
+      <review_id>e3e683f6e3d3</review_id>
+      <reviewer><n>Катерина У.</n></reviewer>
       <review_timestamp>2026-08-01T09:13:30+02:00</review_timestamp>
       <content>Відмінний товар. Гарне обслуговування. Актуальний опис. Швидко відправили. Ввічливий продавець. Актуальна ціна. Товар був у наявності</content>
       <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
@@ -4474,8 +4579,8 @@
       </product></products>
     </review>
     <review>
-      <review_id>fac5b91dfc80</review_id>
-      <reviewer><n>Юрий К.</n></reviewer>
+      <review_id>07601f43c86a</review_id>
+      <reviewer><n>Юрій К.</n></reviewer>
       <review_timestamp>2026-02-28T22:24:25+02:00</review_timestamp>
       <content>Відмінний товар. Гарне обслуговування. Актуальний опис. Швидко відправили. Ввічливий продавець. Актуальна ціна. Товар був у наявності</content>
       <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
@@ -6739,8 +6844,8 @@
       </product></products>
     </review>
     <review>
-      <review_id>a549e74092b6</review_id>
-      <reviewer><n>Алёна А.</n></reviewer>
+      <review_id>980321f25a2f</review_id>
+      <reviewer><n>Елена А.</n></reviewer>
       <review_timestamp>2025-11-16T14:12:32+02:00</review_timestamp>
       <content>Все чудово! Швидка відправка , актуальна ціна.Лампа гарна, працює без нарікань.. Гарне обслуговування. Актуальний опис. Швидко відправили. Ввічливий продавець. Актуальна ціна. Товар був у наявності</content>
       <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
@@ -11644,8 +11749,8 @@
       </product></products>
     </review>
     <review>
-      <review_id>d5f80c3a2f80</review_id>
-      <reviewer><n>Елена С.</n></reviewer>
+      <review_id>d8ba24f02a21</review_id>
+      <reviewer><n>Олена С.</n></reviewer>
       <review_timestamp>2025-05-01T18:09:07+02:00</review_timestamp>
       <content>Рекомендую!. Гарне обслуговування. Актуальний опис. Швидко зв'язались. Швидко відправили. Ввічливий продавець. Актуальна ціна. Товар був у наявності</content>
       <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
@@ -15244,8 +15349,8 @@
       </product></products>
     </review>
     <review>
-      <review_id>f22ba0546cea</review_id>
-      <reviewer><n>Михаил Д.</n></reviewer>
+      <review_id>513827f92580</review_id>
+      <reviewer><n>Михайло Д.</n></reviewer>
       <review_timestamp>2025-02-26T12:55:24+02:00</review_timestamp>
       <content>Відмінний товар</content>
       <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
@@ -15529,8 +15634,8 @@
       </product></products>
     </review>
     <review>
-      <review_id>8e31358d98be</review_id>
-      <reviewer><n>евгений В.</n></reviewer>
+      <review_id>8340b5a0ee5b</review_id>
+      <reviewer><n>Євгеній В.</n></reviewer>
       <review_timestamp>2025-02-23T11:08:58+02:00</review_timestamp>
       <content>Відмінний товар. Гарне обслуговування. Актуальний опис. Швидко зв'язались. Швидко відправили. Ввічливий продавець. Актуальна ціна. Товар був у наявності</content>
       <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
@@ -16129,8 +16234,8 @@
       </product></products>
     </review>
     <review>
-      <review_id>d012fc3f069c</review_id>
-      <reviewer><n>Виктория Т.</n></reviewer>
+      <review_id>e17a103458d5</review_id>
+      <reviewer><n>Вікторія Т.</n></reviewer>
       <review_timestamp>2025-02-16T07:14:36+02:00</review_timestamp>
       <content>Відмінний товар. Гарне обслуговування. Актуальний опис. Швидко зв'язались. Швидко відправили. Ввічливий продавець. Актуальна ціна. Товар був у наявності</content>
       <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
@@ -18049,8 +18154,8 @@
       </product></products>
     </review>
     <review>
-      <review_id>65625485017d</review_id>
-      <reviewer><n>Екатерина Р.</n></reviewer>
+      <review_id>965f7236973b</review_id>
+      <reviewer><n>Катерина К.</n></reviewer>
       <review_timestamp>2025-01-18T23:04:01+02:00</review_timestamp>
       <content>Відмінний товар. Гарне обслуговування. Актуальний опис. Швидко зв'язались. Швидко відправили. Ввічливий продавець. Актуальна ціна. Товар був у наявності</content>
       <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
@@ -20944,8 +21049,8 @@
       </product></products>
     </review>
     <review>
-      <review_id>8bedd6cd902e</review_id>
-      <reviewer><n>Михаил Д.</n></reviewer>
+      <review_id>8be23067c6ca</review_id>
+      <reviewer><n>Михайло Д.</n></reviewer>
       <review_timestamp>2024-12-19T18:26:47+02:00</review_timestamp>
       <content>Відмінний товар</content>
       <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
@@ -26974,8 +27079,8 @@
       </product></products>
     </review>
     <review>
-      <review_id>96bd25ec2545</review_id>
-      <reviewer><n>Алла К.</n></reviewer>
+      <review_id>e0e68fb84163</review_id>
+      <reviewer><n>Алла А.</n></reviewer>
       <review_timestamp>2024-10-15T20:09:42+02:00</review_timestamp>
       <content>Відмінний товар</content>
       <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
@@ -34159,8 +34264,8 @@
       </product></products>
     </review>
     <review>
-      <review_id>d30fc49e2d60</review_id>
-      <reviewer><n>Елена А.</n></reviewer>
+      <review_id>d23a51b51bfb</review_id>
+      <reviewer><n>Олена А.</n></reviewer>
       <review_timestamp>2024-08-03T18:34:50+02:00</review_timestamp>
       <content>Відмінний товар. Гарне обслуговування. Актуальний опис. Швидко зв'язались. Швидко відправили. Ввічливий продавець. Актуальна ціна. Товар був у наявності</content>
       <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
@@ -35179,8 +35284,8 @@
       </product></products>
     </review>
     <review>
-      <review_id>dcd20b18a362</review_id>
-      <reviewer><n>Ирина В.</n></reviewer>
+      <review_id>7833e7c7e006</review_id>
+      <reviewer><n>Ірина В.</n></reviewer>
       <review_timestamp>2024-07-24T12:43:09+02:00</review_timestamp>
       <content>Відмінний товар</content>
       <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
@@ -35194,8 +35299,8 @@
       </product></products>
     </review>
     <review>
-      <review_id>d0b74e880f24</review_id>
-      <reviewer><n>Ирина В.</n></reviewer>
+      <review_id>74b9b10cc15a</review_id>
+      <reviewer><n>Ірина В.</n></reviewer>
       <review_timestamp>2024-07-24T12:43:09+02:00</review_timestamp>
       <content>Відмінний товар</content>
       <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
@@ -35539,8 +35644,8 @@
       </product></products>
     </review>
     <review>
-      <review_id>07c95b3306b8</review_id>
-      <reviewer><n>Елена А.</n></reviewer>
+      <review_id>e3028dad6b1f</review_id>
+      <reviewer><n>Олена А.</n></reviewer>
       <review_timestamp>2024-07-20T11:03:05+02:00</review_timestamp>
       <content>Відмінний товар. Гарне обслуговування. Актуальний опис. Швидко зв'язались. Швидко відправили. Ввічливий продавець. Актуальна ціна. Товар був у наявності</content>
       <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
@@ -46429,8 +46534,8 @@
       </product></products>
     </review>
     <review>
-      <review_id>09c8168a9df8</review_id>
-      <reviewer><n>Ирина В.</n></reviewer>
+      <review_id>0acc2a1c4dd7</review_id>
+      <reviewer><n>Ірина В.</n></reviewer>
       <review_timestamp>2024-04-06T13:55:06+02:00</review_timestamp>
       <content>Відмінний товар. Гарне обслуговування. Актуальний опис. Швидко зв'язались. Швидко відправили. Актуальна ціна. Товар був у наявності</content>
       <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
@@ -46444,8 +46549,8 @@
       </product></products>
     </review>
     <review>
-      <review_id>bc3b6f3aa3d9</review_id>
-      <reviewer><n>Ирина В.</n></reviewer>
+      <review_id>4f9efbc596c3</review_id>
+      <reviewer><n>Ірина В.</n></reviewer>
       <review_timestamp>2024-04-06T13:55:06+02:00</review_timestamp>
       <content>Відмінний товар. Гарне обслуговування. Актуальний опис. Швидко зв'язались. Швидко відправили. Актуальна ціна. Товар був у наявності</content>
       <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
@@ -46459,8 +46564,8 @@
       </product></products>
     </review>
     <review>
-      <review_id>56fca6287773</review_id>
-      <reviewer><n>Ирина В.</n></reviewer>
+      <review_id>b20163c5eb85</review_id>
+      <reviewer><n>Ірина В.</n></reviewer>
       <review_timestamp>2024-04-06T13:55:06+02:00</review_timestamp>
       <content>Відмінний товар. Гарне обслуговування. Актуальний опис. Швидко зв'язались. Швидко відправили. Актуальна ціна. Товар був у наявності</content>
       <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
@@ -50809,8 +50914,8 @@
       </product></products>
     </review>
     <review>
-      <review_id>c0ec197eb25a</review_id>
-      <reviewer><n>Виктория У.</n></reviewer>
+      <review_id>023ecc263b5d</review_id>
+      <reviewer><n>Віктория У.</n></reviewer>
       <review_timestamp>2024-02-25T16:48:20+02:00</review_timestamp>
       <content>Відмінний товар. Гарне обслуговування. Актуальний опис. Швидко зв'язались. Швидко відправили. Товар був у наявності</content>
       <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
@@ -56389,8 +56494,8 @@
       </product></products>
     </review>
     <review>
-      <review_id>ef40ce743bd2</review_id>
-      <reviewer><n>Аліна Ч.</n></reviewer>
+      <review_id>0e7052f4518f</review_id>
+      <reviewer><n>Аліна Н.</n></reviewer>
       <review_timestamp>2024-01-08T11:28:17+02:00</review_timestamp>
       <content>Відмінний товар</content>
       <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
@@ -56404,8 +56509,8 @@
       </product></products>
     </review>
     <review>
-      <review_id>3e28c4b21495</review_id>
-      <reviewer><n>Аліна Ч.</n></reviewer>
+      <review_id>7b660dc10eab</review_id>
+      <reviewer><n>Аліна Н.</n></reviewer>
       <review_timestamp>2024-01-08T11:28:17+02:00</review_timestamp>
       <content>Відмінний товар</content>
       <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
@@ -70924,8 +71029,8 @@
       </product></products>
     </review>
     <review>
-      <review_id>a4641c1de416</review_id>
-      <reviewer><n>Игорь Т.</n></reviewer>
+      <review_id>4cd5a6b8df2e</review_id>
+      <reviewer><n>игорь Т.</n></reviewer>
       <review_timestamp>2023-06-26T09:54:58+02:00</review_timestamp>
       <content>Відмінний товар. Гарне обслуговування. Актуальний опис. Швидко зв'язались. Швидко відправили. Ввічливий продавець. Актуальна ціна. Товар був у наявності</content>
       <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
@@ -75424,8 +75529,8 @@
       </product></products>
     </review>
     <review>
-      <review_id>54b657266f73</review_id>
-      <reviewer><n>Юлия Ш.</n></reviewer>
+      <review_id>cbd32758df65</review_id>
+      <reviewer><n>Юлія Ш.</n></reviewer>
       <review_timestamp>2023-04-09T16:46:35+02:00</review_timestamp>
       <content>Відмінний товар. Швидко зв'язались. Швидко відправили. Ввічливий продавець</content>
       <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
@@ -81559,8 +81664,8 @@
       </product></products>
     </review>
     <review>
-      <review_id>8fb4d8eab3c0</review_id>
-      <reviewer><n>Тетяна С.</n></reviewer>
+      <review_id>d8c26fa0272b</review_id>
+      <reviewer><n>Татьяна С.</n></reviewer>
       <review_timestamp>2022-12-07T10:19:41+02:00</review_timestamp>
       <content>Відмінний товар. Гарне обслуговування. Актуальний опис. Швидко зв'язались. Швидко відправили. Ввічливий продавець. Актуальна ціна. Товар був у наявності</content>
       <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
@@ -87049,8 +87154,8 @@
       </product></products>
     </review>
     <review>
-      <review_id>fb6921f417b5</review_id>
-      <reviewer><n>Алена Ц.</n></reviewer>
+      <review_id>5cc3639f6c06</review_id>
+      <reviewer><n>Альона Ц.</n></reviewer>
       <review_timestamp>2022-07-29T15:34:17+02:00</review_timestamp>
       <content>Відмінний товар. Гарне обслуговування. Швидко зв'язались. Швидко відправили</content>
       <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
@@ -87529,8 +87634,8 @@
       </product></products>
     </review>
     <review>
-      <review_id>e038de1a21e6</review_id>
-      <reviewer><n>виталий П.</n></reviewer>
+      <review_id>5b9cb3c4d5c6</review_id>
+      <reviewer><n>Віталій П.</n></reviewer>
       <review_timestamp>2022-07-16T08:49:57+02:00</review_timestamp>
       <content>Відмінний товар. Гарне обслуговування. Актуальний опис. Швидко зв'язались. Швидко відправили. Ввічливий продавець. Актуальна ціна. Товар був у наявності</content>
       <review_url type="group">https://medhome.in.ua/ua/testimonials</review_url>
